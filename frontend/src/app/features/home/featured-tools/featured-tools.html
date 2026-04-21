@@ -1,0 +1,33 @@
+<section class="featured-tools">
+  <div class="featured-tools__header">
+    <h2>Featured Tools</h2>
+    <p>Handpicked for quality and reliability</p>
+  </div>
+
+  <div class="featured-tools__grid">
+    @for (tool of tools; track tool.id) {
+      <mat-card class="tool-card">
+        <div class="tool-card__icon-wrapper">
+          <mat-icon>{{ tool.icon }}</mat-icon>
+        </div>
+        <mat-card-content>
+          <mat-chip-set>
+            <mat-chip>{{ tool.category }}</mat-chip>
+          </mat-chip-set>
+          <h3 class="tool-card__name">{{ tool.name }}</h3>
+          <p class="tool-card__description">{{ tool.description }}</p>
+        </mat-card-content>
+        <mat-card-actions>
+          <a mat-button color="primary" [routerLink]="['/tools', tool.id]">
+            View Details
+            <mat-icon>chevron_right</mat-icon>
+          </a>
+        </mat-card-actions>
+      </mat-card>
+    }
+  </div>
+
+  <div class="featured-tools__footer">
+    <a mat-stroked-button color="primary" routerLink="/catalog">View All Tools</a>
+  </div>
+</section>

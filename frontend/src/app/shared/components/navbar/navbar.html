@@ -1,0 +1,15 @@
+<mat-toolbar class="navbar">
+  <a routerLink="/" class="navbar__brand">
+    <mat-icon>build</mat-icon>
+    <span>ToolStore</span>
+  </a>
+
+  <div class="navbar__spacer"></div>
+
+  <nav class="navbar__links">
+    <a mat-button routerLink="/" routerLinkActive="navbar__link--active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+    <a mat-button routerLink="/catalog">Catalog</a>
+    <a mat-button routerLink="/about">About</a>
+    <a mat-button routerLink="/contact">Contact</a>
+  </nav>
+</mat-toolbar>
